@@ -1,0 +1,151 @@
+id,clip,frame,ax,ay,bx,by,object_a,object_b,pair_type,round_1,round_2,round_3,final_label,votes
+TEST01_0045_1,TEST01,45,1631,846,1013,789,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0045_2,TEST01,45,1188,758,1013,789,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0045_3,TEST01,45,1188,758,1631,846,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0045_4,TEST01,45,1188,758,1226,599,car,traffic light,includes other object,a,a,a,a,3 of 3
+TEST01_0045_5,TEST01,45,1700,600,1631,846,advertising pole,car,includes other object,b,b,b,b,3 of 3
+TEST01_0180_1,TEST01,180,1388,793,986,778,car,car,two road users,b,unsure,b,b,2 of 3
+TEST01_0180_2,TEST01,180,1388,793,1815,984,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0180_3,TEST01,180,1107,740,1388,793,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0180_4,TEST01,180,986,778,1700,640,car,advertising pole,includes other object,b,a,a,a,2 of 3
+TEST01_0180_5,TEST01,180,861,727,1107,740,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0265_1,TEST01,265,1388,841,546,786,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0265_2,TEST01,265,546,786,760,772,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0265_3,TEST01,265,1085,768,949,775,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0265_4,TEST01,265,1085,768,1287,608,car,traffic light,includes other object,b,b,a,b,2 of 3
+TEST01_0265_5,TEST01,265,949,775,760,772,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0350_1,TEST01,350,549,816,1122,782,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0350_2,TEST01,350,945,756,1122,782,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0350_3,TEST01,350,1013,748,945,756,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0350_4,TEST01,350,549,816,258,267,car,traffic light,includes other object,a,a,a,a,3 of 3
+TEST01_0350_5,TEST01,350,1250,700,1122,782,gate pillar,car,includes other object,b,b,b,b,3 of 3
+TEST01_0435_1,TEST01,435,1650,600,1721,924,gate pillar,car,includes other object,b,b,b,b,3 of 3
+TEST01_0435_2,TEST01,435,664,750,1101,759,car,car,two road users,unsure,unsure,b,,excluded
+TEST01_0435_3,TEST01,435,1101,759,959,745,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0435_4,TEST01,435,1172,720,1101,759,advertising panel,car,includes other object,b,b,b,b,3 of 3
+TEST01_0435_5,TEST01,435,664,750,959,745,car,car,two road users,unsure,a,a,a,2 of 3
+TEST01_0520_1,TEST01,520,1700,866,1382,854,flower pot,car,includes other object,unsure,b,b,b,2 of 3
+TEST01_0520_2,TEST01,520,588,746,655,746,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0520_3,TEST01,520,926,737,1023,744,car,car,two road users,unsure,unsure,a,,excluded
+TEST01_0520_4,TEST01,520,1023,744,588,746,car,car,two road users,unsure,unsure,a,,excluded
+TEST01_0520_5,TEST01,520,926,737,819,739,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0605_1,TEST01,605,253,875,1240,817,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0605_2,TEST01,605,1830,890,1240,817,flower pot,car,includes other object,a,a,b,a,2 of 3
+TEST01_0605_3,TEST01,605,1008,745,909,740,car,car,two road users,b,unsure,b,b,2 of 3
+TEST01_0605_4,TEST01,605,1240,817,1008,745,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0605_5,TEST01,605,958,735,909,740,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0690_1,TEST01,690,1144,792,1572,850,car,flower pot,includes other object,b,b,b,b,3 of 3
+TEST01_0690_2,TEST01,690,1337,614,1144,792,traffic light,car,includes other object,b,b,b,b,3 of 3
+TEST01_0690_3,TEST01,690,794,742,917,737,car,car,two road users,unsure,a,b,,excluded
+TEST01_0690_4,TEST01,690,1165,400,1144,792,traffic light,car,includes other object,b,b,b,b,3 of 3
+TEST01_0690_5,TEST01,690,794,742,352,636,car,traffic light,includes other object,b,b,b,b,3 of 3
+TEST01_0775_1,TEST01,775,346,849,1052,769,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0775_2,TEST01,775,1444,834,1052,769,flower pot,car,includes other object,a,a,a,a,3 of 3
+TEST01_0775_3,TEST01,775,775,736,905,738,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0775_4,TEST01,775,775,736,599,740,car,car,two road users,unsure,a,a,a,2 of 3
+TEST01_0775_5,TEST01,775,1052,769,599,740,car,car,two road users,a,a,a,a,3 of 3
+TEST01_0860_1,TEST01,860,63,804,304,700,car,advertising pole,includes other object,a,a,a,a,3 of 3
+TEST01_0860_2,TEST01,860,1030,757,1634,868,car,flower pot,includes other object,b,b,b,b,3 of 3
+TEST01_0860_3,TEST01,860,918,735,1030,757,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0860_4,TEST01,860,1030,757,63,804,car,car,two road users,b,b,b,b,3 of 3
+TEST01_0860_5,TEST01,860,304,700,1634,868,advertising pole,flower pot,includes other object,b,b,b,b,3 of 3
+TEST02_0045_1,TEST02,45,942,867,1249,871,car,car,two road users,a,a,a,a,3 of 3
+TEST02_0045_2,TEST02,45,687,671,942,867,truck,car,two road users,b,b,b,b,3 of 3
+TEST02_0045_3,TEST02,45,1399,735,1249,871,truck,car,two road users,b,b,b,b,3 of 3
+TEST02_0045_4,TEST02,45,1249,871,1559,928,car,motorcycle,two road users,b,a,a,a,2 of 3
+TEST02_0045_5,TEST02,45,942,867,635,876,car,motorcycle,two road users,a,a,a,a,3 of 3
+TEST02_0135_1,TEST02,135,756,893,1160,814,car,minibus,two road users,a,a,a,a,3 of 3
+TEST02_0135_2,TEST02,135,1493,985,756,893,motorcycle,car,two road users,a,a,a,a,3 of 3
+TEST02_0135_3,TEST02,135,614,681,1160,814,truck,minibus,two road users,b,b,b,b,3 of 3
+TEST02_0135_4,TEST02,135,1160,814,1336,560,minibus,board post,includes other object,a,a,a,a,3 of 3
+TEST02_0135_5,TEST02,135,1160,814,1493,985,minibus,motorcycle,two road users,b,b,b,b,3 of 3
+TEST02_0225_1,TEST02,225,894,896,1392,883,car,truck,two road users,b,a,a,a,2 of 3
+TEST02_0225_2,TEST02,225,810,693,894,896,truck,car,two road users,b,b,b,b,3 of 3
+TEST02_0225_3,TEST02,225,1074,755,810,693,truck,truck,two road users,b,b,b,b,3 of 3
+TEST02_0225_4,TEST02,225,1074,755,1392,883,truck,truck,two road users,b,b,b,b,3 of 3
+TEST02_0225_5,TEST02,225,894,896,250,930,car,road barrier,includes other object,b,a,a,a,2 of 3
+TEST02_0315_1,TEST02,315,982,874,1324,840,car,truck,two road users,a,a,a,a,3 of 3
+TEST02_0315_2,TEST02,315,1122,725,874,694,truck,truck,two road users,b,b,b,b,3 of 3
+TEST02_0315_3,TEST02,315,1167,816,1324,840,motorcyclist,truck,two road users,b,b,b,b,3 of 3
+TEST02_0315_4,TEST02,315,982,874,1167,816,car,motorcyclist,two road users,a,a,a,a,3 of 3
+TEST02_0315_5,TEST02,315,874,694,982,874,truck,car,two road users,b,b,b,b,3 of 3
+TEST02_0405_1,TEST02,405,1554,822,1003,878,motorcyclist,car,two road users,a,a,a,a,3 of 3
+TEST02_0405_2,TEST02,405,1003,878,1218,773,car,truck,two road users,a,a,a,a,3 of 3
+TEST02_0405_3,TEST02,405,1218,773,889,693,truck,truck,two road users,unsure,b,a,,excluded
+TEST02_0405_4,TEST02,405,1218,773,1554,822,truck,motorcyclist,two road users,b,b,b,b,3 of 3
+TEST02_0405_5,TEST02,405,1003,878,320,850,car,road barrier,includes other object,a,b,a,a,2 of 3
+TEST02_0495_1,TEST02,495,1019,894,1433,845,car,truck,two road users,a,a,a,a,3 of 3
+TEST02_0495_2,TEST02,495,898,717,1019,894,truck,car,two road users,b,b,b,b,3 of 3
+TEST02_0495_3,TEST02,495,1433,845,1171,765,truck,truck,two road users,a,a,a,a,3 of 3
+TEST02_0495_4,TEST02,495,898,717,1171,765,truck,truck,two road users,a,a,a,a,3 of 3
+TEST02_0495_5,TEST02,495,1782,172,1433,845,truck,truck,two road users,a,a,a,a,3 of 3
+TEST02_0585_1,TEST02,585,990,871,1670,719,car,truck,two road users,b,b,b,b,3 of 3
+TEST02_0585_2,TEST02,585,1231,899,990,871,motorcycle,car,two road users,b,b,b,b,3 of 3
+TEST02_0585_3,TEST02,585,1329,884,1231,899,motorcycle,motorcycle,two road users,b,b,b,b,3 of 3
+TEST02_0585_4,TEST02,585,889,728,1231,899,truck,motorcycle,two road users,b,b,b,b,3 of 3
+TEST02_0585_5,TEST02,585,990,871,252,832,car,wall,includes other object,b,b,a,b,2 of 3
+TEST02_0675_1,TEST02,675,971,859,1391,873,car,car,two road users,b,b,b,b,3 of 3
+TEST02_0675_2,TEST02,675,1391,873,1176,838,car,car,two road users,a,a,a,a,3 of 3
+TEST02_0675_3,TEST02,675,1176,838,881,719,car,truck,two road users,unsure,a,a,a,2 of 3
+TEST02_0675_4,TEST02,675,971,859,855,824,car,motorcyclist,two road users,a,a,a,a,3 of 3
+TEST02_0675_5,TEST02,675,971,859,1176,838,car,car,two road users,a,a,a,a,3 of 3
+TEST02_0765_1,TEST02,765,1416,817,980,883,truck,car,two road users,a,a,a,a,3 of 3
+TEST02_0765_2,TEST02,765,853,918,980,883,motorcycle,car,two road users,b,b,b,b,3 of 3
+TEST02_0765_3,TEST02,765,874,753,1416,817,truck,truck,two road users,b,b,b,b,3 of 3
+TEST02_0765_4,TEST02,765,1416,817,1845,923,truck,car,two road users,a,a,a,a,3 of 3
+TEST02_0765_5,TEST02,765,980,883,150,840,car,wall,includes other object,b,b,a,b,2 of 3
+TEST02_0855_1,TEST02,855,1626,904,1443,889,motorcyclist,car,two road users,a,a,a,a,3 of 3
+TEST02_0855_2,TEST02,855,947,894,1236,980,car,motorcycle,two road users,b,b,b,b,3 of 3
+TEST02_0855_3,TEST02,855,1294,921,1443,889,car,car,two road users,b,b,b,b,3 of 3
+TEST02_0855_4,TEST02,855,1149,905,1236,980,motorcycle,motorcycle,two road users,b,b,b,b,3 of 3
+TEST02_0855_5,TEST02,855,1087,821,1294,921,truck,car,two road users,b,b,b,b,3 of 3
+TEST03_0037_1,TEST03,37,580,705,912,829,road sign,car,includes other object,b,b,b,b,3 of 3
+TEST03_0037_2,TEST03,37,912,829,1074,940,car,road surface,includes other object,b,b,b,b,3 of 3
+TEST03_0037_3,TEST03,37,912,829,1361,803,car,truck,two road users,a,a,a,a,3 of 3
+TEST03_0037_4,TEST03,37,912,829,1530,776,car,truck,two road users,a,a,a,a,3 of 3
+TEST03_0037_5,TEST03,37,1361,803,1530,776,truck,truck,two road users,b,b,a,b,2 of 3
+TEST03_0112_1,TEST03,112,911,829,1104,1010,car,road surface,includes other object,b,b,b,b,3 of 3
+TEST03_0112_2,TEST03,112,911,829,560,950,car,road surface,includes other object,b,b,b,b,3 of 3
+TEST03_0112_3,TEST03,112,911,829,1204,793,car,truck,two road users,a,a,a,a,3 of 3
+TEST03_0112_4,TEST03,112,911,829,985,759,car,road sign,includes other object,a,a,a,a,3 of 3
+TEST03_0112_5,TEST03,112,1204,793,1554,936,truck,road surface,includes other object,b,b,b,b,3 of 3
+TEST03_0187_1,TEST03,187,899,827,1700,934,car,car,two road users,b,b,b,b,3 of 3
+TEST03_0187_2,TEST03,187,1070,934,1700,934,road surface,car,includes other object,b,b,b,b,3 of 3
+TEST03_0187_3,TEST03,187,560,980,1700,934,road surface,car,includes other object,unsure,unsure,a,,excluded
+TEST03_0187_4,TEST03,187,899,827,1000,742,car,road sign,includes other object,a,a,a,a,3 of 3
+TEST03_0187_5,TEST03,187,1070,934,899,827,road surface,car,includes other object,a,a,a,a,3 of 3
+TEST03_0262_1,TEST03,262,1125,841,880,825,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0262_2,TEST03,262,1125,841,896,684,car,road sign,includes other object,a,a,a,a,3 of 3
+TEST03_0262_3,TEST03,262,1125,841,1030,914,car,road surface,includes other object,b,b,b,b,3 of 3
+TEST03_0262_4,TEST03,262,1125,841,1627,600,car,lamp post,includes other object,a,a,a,a,3 of 3
+TEST03_0262_5,TEST03,262,1030,914,880,825,road surface,car,includes other object,a,a,a,a,3 of 3
+TEST03_0337_1,TEST03,337,1026,828,878,822,car,car,two road users,a,a,b,a,2 of 3
+TEST03_0337_2,TEST03,337,880,470,1026,828,road sign,car,includes other object,a,a,b,a,2 of 3
+TEST03_0337_3,TEST03,337,540,700,878,822,sign gantry leg,car,includes other object,b,b,b,b,3 of 3
+TEST03_0337_4,TEST03,337,1020,914,1026,828,road surface,car,includes other object,a,a,a,a,3 of 3
+TEST03_0337_5,TEST03,337,1700,764,1026,828,truck,car,two road users,b,b,b,b,3 of 3
+TEST03_0412_1,TEST03,412,1425,879,883,826,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0412_2,TEST03,412,883,826,998,826,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0412_3,TEST03,412,1280,830,1425,879,car,car,two road users,b,b,b,b,3 of 3
+TEST03_0412_4,TEST03,412,883,826,1060,940,car,road surface,includes other object,b,b,b,b,3 of 3
+TEST03_0412_5,TEST03,412,1425,879,1546,545,car,lamp post,includes other object,a,a,a,a,3 of 3
+TEST03_0487_1,TEST03,487,1102,844,1296,832,car,car,two road users,unsure,a,a,a,2 of 3
+TEST03_0487_2,TEST03,487,1102,844,889,822,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0487_3,TEST03,487,889,822,991,823,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0487_4,TEST03,487,1296,832,889,822,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0487_5,TEST03,487,1010,940,1102,844,road surface,car,includes other object,a,a,a,a,3 of 3
+TEST03_0562_1,TEST03,562,1064,832,1060,920,car,road surface,includes other object,b,b,b,b,3 of 3
+TEST03_0562_2,TEST03,562,913,827,1064,832,car,car,two road users,b,b,b,b,3 of 3
+TEST03_0562_3,TEST03,562,1064,832,1135,820,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0562_4,TEST03,562,913,827,965,823,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0562_5,TEST03,562,913,827,842,784,car,board,includes other object,a,a,a,a,3 of 3
+TEST03_0637_1,TEST03,637,1064,826,901,821,car,car,two road users,unsure,a,b,,excluded
+TEST03_0637_2,TEST03,637,1064,826,1240,827,car,car,two road users,b,a,a,a,2 of 3
+TEST03_0637_3,TEST03,637,901,821,971,819,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0637_4,TEST03,637,746,748,901,821,board,car,includes other object,b,b,b,b,3 of 3
+TEST03_0637_5,TEST03,637,1064,826,1040,910,car,road surface,includes other object,b,b,b,b,3 of 3
+TEST03_0712_1,TEST03,712,908,829,1052,827,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0712_2,TEST03,712,908,829,994,820,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0712_3,TEST03,712,1052,827,1111,820,car,car,two road users,a,a,a,a,3 of 3
+TEST03_0712_4,TEST03,712,1080,936,908,829,road surface,car,includes other object,a,a,a,a,3 of 3
+TEST03_0712_5,TEST03,712,994,820,1111,820,car,car,two road users,unsure,unsure,a,,excluded

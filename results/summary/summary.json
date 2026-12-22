@@ -1,0 +1,399 @@
+{
+  "ordinal_accuracy": {
+    "all": {
+      "zipdepth": {
+        "correct": 126,
+        "pairs": 142,
+        "percent": 88.73239436619718,
+        "ci95": [
+          83.6,
+          93.6
+        ]
+      },
+      "vda": {
+        "correct": 125,
+        "pairs": 142,
+        "percent": 88.02816901408451,
+        "ci95": [
+          82.7,
+          92.7
+        ]
+      },
+      "difference": {
+        "points": 0.7042253521126725,
+        "ci95": [
+          -4.9,
+          5.7
+        ]
+      }
+    },
+    "TEST01": {
+      "zipdepth": {
+        "correct": 43,
+        "pairs": 46,
+        "percent": 93.47826086956522,
+        "ci95": [
+          87.2,
+          100.0
+        ]
+      },
+      "vda": {
+        "correct": 41,
+        "pairs": 46,
+        "percent": 89.13043478260869,
+        "ci95": [
+          83.3,
+          95.6
+        ]
+      },
+      "difference": {
+        "points": 4.34782608695653,
+        "ci95": [
+          0.0,
+          10.4
+        ]
+      }
+    },
+    "TEST02": {
+      "zipdepth": {
+        "correct": 40,
+        "pairs": 49,
+        "percent": 81.63265306122449,
+        "ci95": [
+          68.8,
+          92.0
+        ]
+      },
+      "vda": {
+        "correct": 45,
+        "pairs": 49,
+        "percent": 91.83673469387756,
+        "ci95": [
+          85.4,
+          98.0
+        ]
+      },
+      "difference": {
+        "points": -10.204081632653072,
+        "ci95": [
+          -23.4,
+          0.0
+        ]
+      }
+    },
+    "TEST03": {
+      "zipdepth": {
+        "correct": 43,
+        "pairs": 47,
+        "percent": 91.48936170212765,
+        "ci95": [
+          84.8,
+          97.8
+        ]
+      },
+      "vda": {
+        "correct": 39,
+        "pairs": 47,
+        "percent": 82.97872340425532,
+        "ci95": [
+          69.6,
+          93.6
+        ]
+      },
+      "difference": {
+        "points": 8.510638297872333,
+        "ci95": [
+          0.0,
+          19.6
+        ]
+      }
+    },
+    "same label in 3 of 3 rounds": {
+      "zipdepth": {
+        "correct": 115,
+        "pairs": 122,
+        "percent": 94.26229508196722,
+        "ci95": [
+          90.6,
+          97.6
+        ]
+      },
+      "vda": {
+        "correct": 112,
+        "pairs": 122,
+        "percent": 91.80327868852459,
+        "ci95": [
+          87.1,
+          96.0
+        ]
+      },
+      "difference": {
+        "points": 2.4590163934426386,
+        "ci95": [
+          -2.4,
+          7.7
+        ]
+      }
+    },
+    "same label in 2 of 3 rounds": {
+      "zipdepth": {
+        "correct": 11,
+        "pairs": 20,
+        "percent": 55.00000000000001,
+        "ci95": [
+          36.4,
+          75.0
+        ]
+      },
+      "vda": {
+        "correct": 13,
+        "pairs": 20,
+        "percent": 65.0,
+        "ci95": [
+          45.0,
+          81.8
+        ]
+      },
+      "difference": {
+        "points": -9.999999999999993,
+        "ci95": [
+          -33.3,
+          16.7
+        ]
+      }
+    },
+    "two road users": {
+      "zipdepth": {
+        "correct": 85,
+        "pairs": 95,
+        "percent": 89.47368421052632,
+        "ci95": [
+          83.7,
+          94.7
+        ]
+      },
+      "vda": {
+        "correct": 85,
+        "pairs": 95,
+        "percent": 89.47368421052632,
+        "ci95": [
+          83.5,
+          94.8
+        ]
+      },
+      "difference": {
+        "points": 0.0,
+        "ci95": [
+          -6.1,
+          5.9
+        ]
+      }
+    },
+    "includes other object": {
+      "zipdepth": {
+        "correct": 41,
+        "pairs": 47,
+        "percent": 87.2340425531915,
+        "ci95": [
+          77.8,
+          95.1
+        ]
+      },
+      "vda": {
+        "correct": 40,
+        "pairs": 47,
+        "percent": 85.1063829787234,
+        "ci95": [
+          75.0,
+          93.8
+        ]
+      },
+      "difference": {
+        "points": 2.1276595744680975,
+        "ci95": [
+          -7.1,
+          12.5
+        ]
+      }
+    },
+    "median 3x3 reading, correct": {
+      "zipdepth": 126,
+      "vda": 125
+    }
+  },
+  "kitti_accuracy": {
+    "256": {
+      "652": {
+        "abs_rel": 0.09721930227899478,
+        "delta1": 0.9065363245698373,
+        "rmse": 4.069039982109348
+      },
+      "604": {
+        "abs_rel": 0.09848228938236142,
+        "delta1": 0.9042710012502994,
+        "rmse": 4.091669240682725
+      },
+      "48": {
+        "abs_rel": 0.08132671456163128,
+        "delta1": 0.935041643007366,
+        "rmse": 3.7842884783943496
+      }
+    },
+    "320": {
+      "652": {
+        "abs_rel": 0.11242253980113685,
+        "delta1": 0.8834552088885602,
+        "rmse": 4.376779827694952
+      },
+      "604": {
+        "abs_rel": 0.11383423549647363,
+        "delta1": 0.8806021662878519,
+        "rmse": 4.409696017373476
+      },
+      "48": {
+        "abs_rel": 0.09465870230148236,
+        "delta1": 0.9193559949474799,
+        "rmse": 3.9625844409068427
+      }
+    },
+    "384": {
+      "652": {
+        "abs_rel": 0.12408390414381137,
+        "delta1": 0.8611041470640873,
+        "rmse": 4.600433463699247
+      },
+      "604": {
+        "abs_rel": 0.1255704105295093,
+        "delta1": 0.8577793431251861,
+        "rmse": 4.639193472088567
+      },
+      "48": {
+        "abs_rel": 0.10537869879044592,
+        "delta1": 0.902941263295253,
+        "rmse": 4.112703358133634
+      }
+    }
+  },
+  "scale_stability": {
+    "SEQ01 zipdepth": {
+      "frames": 250,
+      "absrel_per_frame": 0.107291470176292,
+      "delta1_per_frame": 0.9027783679148835,
+      "absrel_sequence": 0.11685654547288553,
+      "delta1_sequence": 0.8792575121247098,
+      "instability": 0.009565075296593525,
+      "scale_variation": 0.11155765891189832
+    },
+    "SEQ01 vda": {
+      "frames": 250,
+      "absrel_per_frame": 0.08308338720464618,
+      "delta1_per_frame": 0.9568556185137397,
+      "absrel_sequence": 0.09328823008727209,
+      "delta1_sequence": 0.954240539074616,
+      "instability": 0.010204842882625926,
+      "scale_variation": 0.05744394271653935
+    },
+    "SEQ02 zipdepth": {
+      "frames": 250,
+      "absrel_per_frame": 0.09643969706034707,
+      "delta1_per_frame": 0.8913238439301577,
+      "absrel_sequence": 0.10845390944711199,
+      "delta1_sequence": 0.8667057371556578,
+      "instability": 0.012014212386764896,
+      "scale_variation": 0.07963179893108605
+    },
+    "SEQ02 vda": {
+      "frames": 250,
+      "absrel_per_frame": 0.09433294848335341,
+      "delta1_per_frame": 0.9297405283346111,
+      "absrel_sequence": 0.10014887861267298,
+      "delta1_sequence": 0.9179924400338818,
+      "instability": 0.005815930129319564,
+      "scale_variation": 0.0481508726435481
+    }
+  },
+  "speed": {
+    "TEST01 zipdepth": {
+      "fps_median": 79.25160449266583,
+      "fps_min": 72.2362205026021,
+      "fps_max": 80.07606313487753,
+      "model_ms_median": 10.713577206666653,
+      "peak_gpu_gb": 0.10477876663208008
+    },
+    "TEST01 vda": {
+      "fps_median": 8.950841530236836,
+      "fps_min": 7.877918718259545,
+      "fps_max": 9.081443001279645,
+      "model_ms_median": 108.0293955955555,
+      "peak_gpu_gb": 3.732635498046875
+    },
+    "TEST02 zipdepth": {
+      "fps_median": 80.73440530451069,
+      "fps_min": 79.65582633429263,
+      "fps_max": 81.34232764852268,
+      "model_ms_median": 10.58313162000003,
+      "peak_gpu_gb": 0.10477876663208008
+    },
+    "TEST02 vda": {
+      "fps_median": 8.020925541394064,
+      "fps_min": 7.944679696518626,
+      "fps_max": 9.010836102150687,
+      "model_ms_median": 120.961275431111,
+      "peak_gpu_gb": 3.732635498046875
+    },
+    "TEST03 zipdepth": {
+      "fps_median": 78.31400980214929,
+      "fps_min": 77.62101714176363,
+      "fps_max": 82.74601174967023,
+      "model_ms_median": 10.828158060000002,
+      "peak_gpu_gb": 0.10477876663208008
+    },
+    "TEST03 vda": {
+      "fps_median": 8.76810421465216,
+      "fps_min": 7.818903388747461,
+      "fps_max": 9.605911481245329,
+      "model_ms_median": 109.94745730666682,
+      "peak_gpu_gb": 3.732635498046875
+    }
+  },
+  "added_after_the_results": {
+    "rule 'the lower point is nearer', [correct, pairs]": {
+      "all": [
+        111,
+        142
+      ],
+      "TEST01": [
+        37,
+        46
+      ],
+      "TEST02": [
+        32,
+        49
+      ],
+      "TEST03": [
+        42,
+        47
+      ]
+    },
+    "kitti input size": {
+      "256 minus 384": {
+        "absrel_points": -2.686460186481659,
+        "ci95_by_drive": [
+          -3.21238139560003,
+          -2.0963184001959436
+        ],
+        "drives_improved": 27,
+        "drives": 28
+      },
+      "320 minus 384": {
+        "absrel_points": -1.166136434267452,
+        "ci95_by_drive": [
+          -1.3299241248142712,
+          -0.9767436364356544
+        ],
+        "drives_improved": 27,
+        "drives": 28
+      }
+    }
+  }
+}
