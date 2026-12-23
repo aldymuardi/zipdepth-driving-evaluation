@@ -104,8 +104,6 @@ The code in this repository is available under the [MIT License](LICENSE). Other
 | [KITTI](https://www.cvlibs.net/datasets/kitti/) | Geiger et al.; Uhrig et al. | CC BY-NC-SA 3.0 |
 | Videos | Tom Fisk, German Korb, Altaf Shah, Jabriel (Pexels) | Pexels License |
 
-The evaluation was prepared by Aldy Muardi as a course project at Fırat University, Türkiye. AI assistance (Claude) was used for the code, the selection of the point pairs, and the documentation. The labels were given by the author. This project is not affiliated with the authors of the models.
-
 ## References
 
 ```bibtex
